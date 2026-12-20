@@ -1,0 +1,12 @@
+{
+  "spx": {
+    "downloaded_utc": "2026-12-20T22:08:52Z",
+    "sha256": "ae877b73d159bf28094f294b8bbc5cdbe5dce237a90ddddca56cab90d59d278b",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=-1325635200&period2=1798000000&interval=1d"
+  },
+  "vix": {
+    "downloaded_utc": "2026-12-20T22:08:53Z",
+    "sha256": "5fbcbc4078ba72111b494d32310bbf83f221931765e16064a952c27484a19816",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=-1325635200&period2=1798000000&interval=1d"
+  }
+}

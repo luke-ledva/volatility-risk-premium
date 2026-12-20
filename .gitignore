@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+# Downloaded price data is fetched by scripts/run_all.py (see data/MANIFEST.json)
+data/raw/
