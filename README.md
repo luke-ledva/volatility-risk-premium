@@ -1,8 +1,8 @@
-# Is the Volatility Risk Premium Earned by Delta-Hedged Short Options?
+# Volatility Risk Premium: VIX-Based Synthetic Delta-Hedged Straddles
 
 Options markets price in more volatility than the S&P 500 goes on to deliver. This project asks whether a trader who sells that volatility, and hedges the stock exposure daily, actually keeps the difference. It uses free data (S&P 500 and VIX, 1990–2026), with an out-of-sample period and checks for trading costs.
 
-**Short answer:** yes, in this sample. The premium is large and stable, and a delta-hedged short straddle earns it. The returns come with a serious crash risk, in the form of rare large losses.
+**Short answer:** the implied-versus-realized volatility gap is positive in this sample, and a **synthetically priced** delta-hedged straddle has positive modeled P&L. Rare large crash losses matter. VIX is not an observed ATM option quote, and no actual historical option fills or bid–ask data enter this study; the P&L is not evidence that the reported returns were attainable.
 
 | | In-sample 1990–2009 | Out-of-sample 2010–2026 |
 |---|---|---|
@@ -14,7 +14,7 @@ Options markets price in more volatility than the S&P 500 goes on to deliver. Th
 
 Full tables are in [`reports/RESULTS.md`](reports/RESULTS.md). Machine-readable outputs are in [`results/`](results/).
 
-**Treat the Sharpe ratio with caution.** It is high because the strategy loses rarely and by moderate amounts, then loses a lot in crashes. The skew (about −1.5) is the number to look at. Section 4 below shows how much of the result is left after costs.
+**Treat the synthetic P&L Sharpe ratio with caution.** It is high because the strategy loses rarely and by moderate amounts, then loses a lot in crashes. The skew (about −1.5) is the number to look at. Section 4 below shows how much of the result is left after costs.
 
 ---
 
